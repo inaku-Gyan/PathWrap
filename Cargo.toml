@@ -57,7 +57,7 @@ features = [
 ]
 
 [dev-dependencies]
-egui_kittest = "0.37"
+egui_kittest = "0.38"
 uiautomation = "0.25"
 
 [lints.clippy]
